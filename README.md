@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nycpluto <img src="man/figures/nycpluto.png" align="right" width="360" alt="nycpluto package hex logo">
+# nycpluto <img src="man/figures/nycpluto.png" align="right" width="224" alt="nycpluto package hex logo">
 
 <!-- badges: start -->
 

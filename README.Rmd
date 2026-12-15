@@ -14,7 +14,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# nycpluto <img src="man/figures/nycpluto.png" align="right" width="360" alt="nycpluto package hex logo">
+# nycpluto <img src="man/figures/nycpluto.png" align="right" width="224" alt="nycpluto package hex logo">
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/kjhealy/nycpluto/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kjhealy/nycpluto/actions/workflows/R-CMD-check.yaml)
